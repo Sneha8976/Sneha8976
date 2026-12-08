@@ -72,18 +72,6 @@ An AI-based project designed to bridge communication between sign language users
 
 ---
 
-### 🏧 Smart ATM with Biometric Authentication
-
-A smart ATM system concept using biometric authentication to improve the security and reliability of ATM transactions.
-
-**Technologies:** Python, Fingerprint Authentication, MySQL, Flask/Tkinter
-
----
-
-### 📝 AI-Based Online Examination System
-
-An online examination platform incorporating AI-based proctoring concepts to assist with monitoring examination sessions.
-
 **Technologies:** Python, AI/ML, Computer Vision, Web Technologies
 
 ---
@@ -127,11 +115,9 @@ I'm interested in opportunities related to:
 
 ## 🤝 Let's Connect
 
-📧 **Email:** Add your professional email here
+📧 **Email:** snehamalipatil149@gmail.com
 
-💼 **LinkedIn:** Add your LinkedIn profile here
-
-🌐 **Portfolio:** Coming soon
+💼 **LinkedIn:** https://www.linkedin.com/in/snehamalipatil/
 
 🐙 **GitHub:** [Sneha8976](https://github.com/Sneha8976)
 
